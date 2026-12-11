@@ -135,3 +135,6 @@ button.up{font-family:Inter,system-ui,sans-serif;color:var(--ink)}
 .formmsg{min-height:1.4em;margin:8px 4px 0;font-size:14px;color:var(--sub)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.bar i.c-coral{background:var(--coral)}.bar i.c-blue{background:var(--blue)}.bar i.c-sage{background:var(--sage)}
+.bar i{width:0;transition:width .4s}
+.up small+small{font-size:12px}
