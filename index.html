@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://votes.invalid; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="ematille-votes" content="https://votes.invalid">
+<title>ematille: free tools for writers</title>
+<meta name="description" content="Free, private tools for writers, made by one person. Scheme colors every rhyme as you write. Imprint, free book formatting, is coming soon.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ematille">
+<meta property="og:title" content="ematille: free tools for writers, made by hand">
+<meta property="og:description" content="Professional-quality software that costs nothing, runs on your device, and never asks you to make an account.">
+<meta property="og:url" content="https://ematille.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=Caveat:wght@600;700&display=swap">
+<link rel="stylesheet" href="/css/site.css">
+<script src="/js/render.js" defer></script>
+<script src="/js/votes.js" defer></script>
+<script src="/js/home.js" defer></script>
+
+<div class="wrap">
+  <nav><a class="logo" href="/"><i></i>ematille</a>
+    <div class="links"><a href="#tools">Tools</a><a href="#new">What's new</a><a href="#about">About</a><a class="kofi" href="https://ko-fi.com/ematille">♥ Ko-fi</a></div></nav>
+
+  <header class="hero">
+    <div>
+      <div class="eyebrow">A one-person workshop</div>
+      <h1>Free tools for writers, <em>made by hand.</em></h1>
+      <p class="sub">Professional-quality software that costs nothing, runs on your device, and never asks you to make an account.</p>
+      <div class="cta"><a class="btn dark" href="#tools">Browse the tools</a><a class="btn light" href="#vote">Vote on what's next</a></div>
+      <div class="facts"><span class="pill"><b>2</b> tools</span><span class="pill"><b>$0</b> forever</span><span class="pill"><b>0</b> trackers</span></div>
+    </div>
+    <div class="stage">
+      <a class="cut nb" href="/scheme/" aria-label="Scheme: a notebook that colors every rhyme"><div class="ttl">We Wear the Mask</div><p>We wear the mask that grins and <span class="hl r1">lies</span>, it hides our cheeks and shades our <span class="hl r1">eyes</span>, this debt we pay to human <span class="hl r2">guile</span>; with torn and bleeding hearts we <span class="hl r2">smile</span>…</p></a>
+      <span class="sticker s1" aria-hidden="true">Scheme · rhymes in color</span>
+      <a class="cut book" href="/imprint/" aria-label="Imprint: books, beautifully set (coming soon)"><div class="frame"></div><div class="ba">A Novel</div><div class="bt">Chapter<br>One</div><div class="rule"></div><div class="ba">Your Name</div></a>
+      <span class="sticker s2" aria-hidden="true">Imprint · books, beautifully set</span>
+      <a class="cut next" href="#vote">Something new<br>is on the way</a>
+      <span class="note" aria-hidden="true">you vote on what →</span>
+    </div>
+  </header>
+
+  <section id="tools">
+    <div class="sech"><h2>Every tool</h2><p>All free. All private. All yours.</p></div>
+    <div class="tools" id="tool-cards"></div>
+  </section>
+
+  <section>
+    <div class="two">
+      <div class="panel" id="new"><h2>What's new</h2><p class="ps">Small updates, shipped often.</p>
+        <div id="news-list"></div>
+      </div>
+      <div class="panel" id="vote"><h2>What should I build next?</h2><p class="ps">One vote per idea. The top idea gets built next.</p>
+        <div id="vote-list"></div>
+        <form class="suggest" id="suggest-form" novalidate>
+          <label class="sr" for="suggest-text">Suggest a tool</label>
+          <input id="suggest-text" name="text" maxlength="280" placeholder="Suggest a tool…" autocomplete="off">
+          <button type="submit">Send</button>
+        </form>
+        <p class="formmsg" id="suggest-msg" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <div class="promise" id="about">
+    <div><b>Free, for real</b><span>No trials, no paywalls. Tips on Ko-fi keep the lights on.</span></div>
+    <div><b>Private by design</b><span>Your writing stays on your device. No accounts, no tracking.</span></div>
+    <div><b>Made by one person</b><span>Every email gets read and answered by a human.</span></div>
+  </div>
+  <footer><a class="logo small" href="/"><i></i>ematille</a><div class="l"><a href="https://ko-fi.com/ematille">♥ Ko-fi</a><a href="/privacy.html">Privacy</a><a href="mailto:hello@ematille.com">hello@ematille.com</a></div></footer>
+</div>

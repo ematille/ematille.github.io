@@ -10,7 +10,7 @@ function escapeHtml(s) {
 }
 
 const THUMBS = {
-  scheme: '<div class="thumb th1" aria-hidden="true">Whose woods these are I think I <span class="hl r1">know</span>.<br>His house is in the village <span class="hl r1">though</span>;</div>',
+  scheme: '<div class="thumb th1" aria-hidden="true">The woods are lovely, dark and <span class="hl r1">deep</span>,<br>But I have promises to <span class="hl r1">keep</span>,</div>',
   imprint: '<div class="thumb th2" aria-hidden="true"><div class="mb">Chapter<br>One</div><div class="mr"><div>CHAPTER ONE</div></div></div>',
   next: '<div class="thumb th3" aria-hidden="true">your idea here</div>',
 };
