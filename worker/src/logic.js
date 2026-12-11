@@ -31,6 +31,10 @@ function corsHeaders(request, allowedOrigins) {
   };
 }
 
+function isJson(request) {
+  return (request.headers.get('Content-Type') || '').split(';')[0].trim().toLowerCase() === 'application/json';
+}
+
 async function readJson(request) {
   const raw = await request.text();
   if (raw.length > MAX_BODY) return { status: 413 };
@@ -47,6 +51,7 @@ export async function handle(request, { repo, secret, adminToken, allowedOrigins
 
   if (request.method === 'GET' && pathname === '/ideas') return json(200, { ideas: await repo.listIdeas() });
 
+  if (request.method === 'POST' && !isJson(request)) return json(415, { error: 'json_only' });
   if (request.method === 'POST' && pathname === '/vote') {
     const { body, status } = await readJson(request);
     if (status) return json(status, { error: status === 413 ? 'too_large' : 'bad_json' });

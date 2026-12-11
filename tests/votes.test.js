@@ -85,3 +85,15 @@ test('empty list message', () => {
 test('unknown color falls back to sage', () => {
   assert.ok(V.renderVotes([{ id: 'a', name: 'A', color: 'red;x', votes: 1 }], new Set()).includes('class="c-sage"'));
 });
+
+test('safeStorage survives a browser that blocks site storage', () => {
+  const root = {}; Object.defineProperty(root, 'localStorage', { get() { throw new Error('SecurityError'); } });
+  const st = V.safeStorage(root);
+  assert.strictEqual(st.getItem('x'), null);
+  st.setItem('x', '1');
+});
+
+test('vote counts are coerced to numbers', () => {
+  const html = V.renderVotes([{ id: 'a', name: 'A', color: 'sage', votes: '<b>5</b>' }], new Set());
+  assert.ok(!html.includes('<b>'));
+});

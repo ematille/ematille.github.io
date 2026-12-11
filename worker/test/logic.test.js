@@ -148,3 +148,9 @@ test('prune forgets old hashes', async () => {
   assert.strictEqual(await repo.addSuggestion('allowed again', 'h2', t0 + 2), 'ok');
   assert.strictEqual((await repo.listSuggestions()).length, 11);
 });
+
+test('POST without a JSON content type is refused (blocks cross-site simple requests)', async () => {
+  const e = fresh();
+  const r = await handle(req('POST', '/vote', { body: { id: 'cover' }, headers: { 'Content-Type': 'text/plain' } }), e, NOW);
+  assert.strictEqual(r.status, 415);
+});

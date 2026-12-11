@@ -41,9 +41,15 @@ function createVotesClient({ base, fetch, storage, timeoutMs = 4000 }) {
   };
 }
 
+function safeStorage(root) {
+  try { const s = root.localStorage; s.getItem('ematille.probe'); return s; }
+  catch (e) { return { getItem: () => null, setItem: () => {} }; }
+}
+
 function renderVotes(ideas, voted) {
   if (!ideas) return FALLBACK;
   if (!ideas.length) return '<p class="fallback">No ideas up for a vote yet. Suggest one below.</p>';
+  ideas = ideas.map((i) => Object.assign({}, i, { votes: Math.max(0, Math.floor(Number(i.votes))) || 0 }));
   const top = Math.max(...ideas.map((i) => i.votes));
   return ideas.map((i) => {
     const pct = i.votes > 0 ? Math.max(4, Math.round((i.votes / top) * 100)) : 0;
@@ -62,7 +68,7 @@ function mount(doc) {
   const list = doc.getElementById('vote-list'), form = doc.getElementById('suggest-form'), msg = doc.getElementById('suggest-msg');
   if (!list) return;
   if (!base || base === 'https://votes.invalid') { list.innerHTML = FALLBACK; if (form) form.hidden = true; return; }
-  const client = createVotesClient({ base, fetch: root.fetch.bind(root), storage: root.localStorage });
+  const client = createVotesClient({ base, fetch: root.fetch.bind(root), storage: safeStorage(root) });
   let ideas = [];
   const draw = () => {
     list.innerHTML = renderVotes(ideas, new Set(ideas.filter((i) => client.hasVoted(i.id)).map((i) => i.id)));
@@ -91,6 +97,6 @@ function mount(doc) {
   });
 }
 
-const api = { createVotesClient, renderVotes, mount };
+const api = { createVotesClient, renderVotes, mount, safeStorage };
 if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.EmatilleVotes = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this);
