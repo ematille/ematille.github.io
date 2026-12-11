@@ -1,0 +1,29 @@
+/* Shared ematille top bar. Scoped under #ematille-bar so it can't affect the host page. */
+#ematille-bar:empty{display:none}
+#ematille-bar{position:relative;z-index:50;background:#f4efe3;border-bottom:1px solid #e4dccb;font:14px/1.4 Inter,-apple-system,system-ui,sans-serif;color:#1f1e24}
+#ematille-bar .emb{display:flex;align-items:center;gap:14px;max-width:1120px;height:44px;margin:0 auto;padding:0 24px}
+#ematille-bar a{color:inherit;text-decoration:none}
+#ematille-bar .emb-home{display:flex;align-items:center;gap:8px;font:600 16px Fraunces,Georgia,serif}
+#ematille-bar .emb-home i{width:16px;height:16px;border-radius:5px;border:1.5px solid #1f1e24;background:conic-gradient(#9cc8ff 0 33%,#ffb4a8 0 66%,#bfe0ad 0)}
+#ematille-bar .emb-switch{position:relative}
+#ematille-bar summary{list-style:none;cursor:pointer;border:1.5px solid #e4dccb;border-radius:999px;padding:3px 12px;font-weight:600;background:#fffaf0}
+#ematille-bar summary::-webkit-details-marker{display:none}
+#ematille-bar summary::after{content:" ▾";font-size:11px;color:#5f5c64}
+#ematille-bar summary:hover,#ematille-bar details[open] summary{border-color:#1f1e24}
+#ematille-bar ul{position:absolute;left:0;top:36px;margin:0;padding:8px;list-style:none;width:250px;background:#fffaf0;border:2px solid #1f1e24;border-radius:14px;box-shadow:4px 4px 0 #1f1e24}
+#ematille-bar li a{display:block;padding:8px 10px;border-radius:9px}
+#ematille-bar li a:hover,#ematille-bar li a[aria-current="page"]{background:#f4efe3}
+#ematille-bar li b{display:block;font-weight:600}
+#ematille-bar li span{display:block;font-size:12.5px;color:#5f5c64}
+#ematille-bar .emb-all{border-top:1px solid #e4dccb;margin-top:6px;padding-top:6px}
+#ematille-bar .emb-all a{font-weight:600}
+#ematille-bar a:focus-visible,#ematille-bar summary:focus-visible{outline:3px solid #9cc8ff;outline-offset:2px}
+@media (prefers-color-scheme:dark){
+  #ematille-bar{background:#17171b;border-bottom-color:#303038;color:#f4efe3}
+  #ematille-bar .emb-home i{border-color:#f4efe3}
+  #ematille-bar summary{background:#202026;border-color:#303038}
+  #ematille-bar ul{background:#202026;border-color:#f4efe3;box-shadow:4px 4px 0 #000}
+  #ematille-bar li a:hover,#ematille-bar li a[aria-current="page"]{background:#17171b}
+  #ematille-bar li span{color:#a9a9b0}
+  #ematille-bar .emb-all{border-top-color:#303038}
+}
