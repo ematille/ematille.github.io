@@ -1,0 +1,5 @@
+-- Ideas up for a vote. Counts always start at 0. Add a row per idea, then run:
+--   npx wrangler d1 execute ematille-votes --remote --file ideas.sql
+-- Format:
+-- INSERT OR IGNORE INTO ideas (id, name, color, sort, votes) VALUES ('cover', 'Cover designer', 'coral', 1, 0);
+-- To retire an idea: UPDATE ideas SET active = 0 WHERE id = 'cover';
