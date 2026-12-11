@@ -138,3 +138,21 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .bar i.c-coral{background:var(--coral)}.bar i.c-blue{background:var(--blue)}.bar i.c-sage{background:var(--sage)}
 .bar i{width:0;transition:width .4s}
 .up small+small{font-size:12px}
+
+/* ---- simple document pages (privacy, imprint, forwarding) ---- */
+.doc{max-width:680px;margin:10px auto 40px;background:var(--card);border:2px solid var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink);padding:34px 38px}
+.doc h1{font:600 clamp(32px,5vw,44px)/1.05 var(--serif);letter-spacing:-.02em;margin:0 0 6px}
+.doc h2{font:600 26px var(--serif);margin:34px 0 6px;padding-top:24px;border-top:2px dashed var(--line)}
+.doc h3{font:600 18px var(--serif);margin:20px 0 4px}
+.doc p,.doc li{color:#3a3840;font-size:16px}
+.doc a{text-decoration:underline}
+.doc .meta{color:var(--sub);font-size:14px;margin:0 0 18px}
+.doc .toc{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 0;padding:0;list-style:none}
+.doc .toc a{display:inline-block;text-decoration:none;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:14px;font-weight:600}
+.moved{max-width:560px;margin:60px auto;text-align:center}
+.moved p{font-size:18px}
+.soonpage{display:grid;grid-template-columns:220px 1fr;gap:40px;align-items:center;max-width:860px;margin:30px auto 60px}
+.soonpage .cut{position:relative;width:220px;height:300px;transform:rotate(-4deg)}
+.soonpage h1{font:600 clamp(38px,6vw,58px)/1 var(--serif);letter-spacing:-.03em;margin:10px 0 16px}
+.soonpage .sub{margin-bottom:24px}
+@media(max-width:640px){.doc{padding:24px 20px}.soonpage{grid-template-columns:1fr;gap:28px;justify-items:center;text-align:center}.soonpage .cta{justify-content:center}}
