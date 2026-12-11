@@ -1,0 +1,24 @@
+[
+  {
+    "id": "scheme",
+    "name": "Scheme",
+    "tagline": "rhymes in color",
+    "description": "A notebook that colors every rhyme as you write. Slant rhymes, multi-word rhymes, stretched vowels.",
+    "href": "/scheme/",
+    "status": "live",
+    "chip": "Mac · Browser",
+    "action": "Open Scheme",
+    "preview": "scheme"
+  },
+  {
+    "id": "imprint",
+    "name": "Imprint",
+    "tagline": "books, beautifully set",
+    "description": "Turn your manuscript into a polished e-book and print-ready book, with the quality of Vellum or Atticus, for free.",
+    "href": "/imprint/",
+    "status": "soon",
+    "chip": "Coming soon",
+    "action": "Tell me when it launches",
+    "preview": "imprint"
+  }
+]
