@@ -5,11 +5,12 @@ BASE="${BASE:-https://ematille.com}"; VOTES="${1:-}"; FAILS=0
 ok()   { echo "PASS  $1"; }
 bad()  { echo "FAIL  $1"; FAILS=$((FAILS+1)); }
 code() { curl -s -o /dev/null -w '%{http_code}' --max-time 15 "$1"; }
-for p in / /scheme/ /scheme/app/ /imprint/ /privacy.html /shared/bar.js /shared/bar.css /data/tools.json /js/forward.js /app/sw.js; do
+for p in / /scheme/ /scheme/app/ /imprint/ /imprint/app/ /imprint/app/help/privacy.html /privacy.html /shared/bar.js /shared/bar.css /data/tools.json /js/forward.js /app/sw.js; do
   c=$(code "$BASE$p"); [ "$c" = 200 ] && ok "$p 200" || bad "$p $c"
 done
 body=$(curl -s --max-time 15 "$BASE/app/"); [[ "$body" == *"/scheme/app/"* ]] && ok "/app/ forwards to /scheme/app/" || bad "/app/ forwarding page"
 [[ "$(curl -s --max-time 15 "$BASE/app/sw.js")" == *"unregister"* ]] && ok "/app/sw.js is the retirement worker" || bad "/app/sw.js content"
+[[ "$(curl -s --max-time 15 "$BASE/imprint/")" == *"ematille-bar"*"Open Imprint"* ]] && ok "/imprint/ is the real Imprint page with the bar" || bad "/imprint/ content"
 read -r c loc < <(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 15 https://www.ematille.com/)
 [[ "$c" == 301 && "$loc" == https://ematille.com/* ]] && ok "www 301 → apex" || bad "www $c $loc"
 c=$(curl -sL -o /dev/null -w '%{http_code}' --max-time 60 https://github.com/ematille/scheme-site/releases/latest/download/Scheme-mac.zip)

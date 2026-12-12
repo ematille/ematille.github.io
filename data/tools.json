@@ -14,11 +14,11 @@
     "id": "imprint",
     "name": "Imprint",
     "tagline": "books, beautifully set",
-    "description": "Turn your manuscript into a polished e-book and print-ready book, with the quality of Vellum or Atticus, for free.",
+    "description": "Turn a Word manuscript into ebooks for every store and a print PDF for KDP paperbacks. Free, and your book never leaves your computer.",
     "href": "/imprint/",
-    "status": "soon",
-    "chip": "Coming soon",
-    "action": "Tell me when it launches",
+    "status": "live",
+    "chip": "Browser",
+    "action": "Open Imprint",
     "preview": "imprint"
   }
 ]
