@@ -9,7 +9,7 @@ ALLOWED_ORIGINS = "https://ematille.com,http://localhost:8080"
 [[d1_databases]]
 binding = "DB"
 database_name = "ematille-votes"
-database_id = "00000000-0000-0000-0000-000000000000" # filled in at switch-over (plan Task 10)
+database_id = "003a743a-dc8d-4063-b1b0-0b0bd6e70dde"
 
 [triggers]
 crons = ["0 4 * * *"]
