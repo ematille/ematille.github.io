@@ -6,7 +6,13 @@ function choices(selector, select) {
     for (const option of buttons) option.setAttribute('aria-pressed', String(option === button));
   });
 }
-choices('[data-edition]', button => {
+choices('[data-edition], [data-draft]', button => {
+  const draft = button.hasAttribute('data-draft');
+  document.querySelector('#draft').hidden = !draft;
+  document.querySelector('#page').hidden = draft;
+  document.querySelector('.still').setAttribute('aria-label',
+    'The Salt Ledger by Avery Lane, illustrated cover and ' + button.textContent + ' page');
+  if (draft) return;
   document.querySelector('#page').src = '/imprint-media/salt-ledger-' + button.dataset.edition + '.png';
 });
 document.querySelector('.switch').hidden = false;

@@ -93,3 +93,6 @@ h1{font-size:min(15vw,78px);margin:20px 0}.pitch p{margin:auto;max-width:26em}.a
 .downloads>div{margin-top:30px}.bottom{gap:30px}.bottom>div:first-child{grid-column:1/-1}
 }
 @media(max-width:500px){.bottom{grid-template-columns:1fr}.steps{column-gap:5px}.steps b{font-size:13px}.switch button{min-height:40px}}
+.leaf [hidden]{display:none}
+#draft{position:absolute;inset:0;padding:12% 10%;text-align:left;font:1.49cqw/1.52 'Courier New',monospace;color:#292722;overflow:hidden}
+@media(max-width:380px){.switch button{padding-inline:9px}}

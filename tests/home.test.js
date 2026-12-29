@@ -26,3 +26,15 @@ test('all previews, anchors, sample files and publishing guide links are present
     assert.ok(html.includes('href="/imprint/'+guide+'.html"'), guide);
   }
 });
+
+test('the hero offers a temporary demo alongside the regular editor', () => {
+  assert.match(html, /href="\/imprint\/app\/\?demo=sample">Try a sample book<\/a>/);
+  assert.match(html, /Keep copy/);
+  assert.match(html, /File → Download backup/);
+});
+
+test('readers can compare the draft and try the full gallery', () => {
+  assert.match(html, /data-draft>Manuscript/);
+  assert.match(html, /id="draft" hidden>Chapter 1/);
+  assert.match(html, /href="\/imprint\/app\/\?demo=styles"/);
+});
