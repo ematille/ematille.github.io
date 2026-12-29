@@ -1,72 +1,104 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://ematille-votes.ematille.workers.dev; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="ematille-votes" content="https://ematille-votes.ematille.workers.dev">
-<title>ematille: free tools for writers</title>
-<meta name="description" content="Free, private tools for writers, made by one person. Scheme colors every rhyme as you write. Imprint formats your book for every store, free.">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="ematille">
-<meta property="og:title" content="ematille: free tools for writers, made by hand">
-<meta property="og:description" content="Professional-quality software that costs nothing, runs on your device, and never asks you to make an account.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imprint — Free book formatting for ebooks and print</title>
+<meta name="description" content="Write and format your book in your browser. Import Word, preview 24 styles and export EPUB and print PDF files for free. No account or manuscript upload.">
+<link rel="canonical" href="https://ematille.com/">
 <meta property="og:url" content="https://ematille.com/">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=Caveat:wght@600;700&display=swap">
-<link rel="stylesheet" href="/css/site.css">
-<script src="/js/render.js" defer></script>
-<script src="/js/votes.js" defer></script>
-<script src="/js/home.js" defer></script>
-
-<div class="wrap">
-  <nav><a class="logo" href="/"><i></i>ematille</a>
-    <div class="links"><a href="#tools">Tools</a><a href="#new">What's new</a><a href="#about">About</a><a class="kofi" href="https://ko-fi.com/ematille">♥ Ko-fi</a></div></nav>
-
-  <header class="hero">
-    <div>
-      <div class="eyebrow">A one-person workshop</div>
-      <h1>Free tools for writers, <em>made by hand.</em></h1>
-      <p class="sub">Professional-quality software that costs nothing, runs on your device, and never asks you to make an account.</p>
-      <div class="cta"><a class="btn dark" href="#tools">Browse the tools</a><a class="btn light" href="#vote">Vote on what's next</a></div>
-      <div class="facts"><span class="pill"><b>2</b> tools</span><span class="pill"><b>$0</b> forever</span><span class="pill"><b>0</b> trackers</span></div>
-    </div>
-    <div class="stage">
-      <a class="cut nb" href="/scheme/" aria-label="Scheme: a notebook that colors every rhyme"><div class="ttl">We Wear the Mask</div><p>We wear the mask that grins and <span class="hl r1">lies</span>, it hides our cheeks and shades our <span class="hl r1">eyes</span>, this debt we pay to human <span class="hl r2">guile</span>; with torn and bleeding hearts we <span class="hl r2">smile</span>…</p></a>
-      <span class="sticker s1" aria-hidden="true">Scheme · rhymes in color</span>
-      <a class="cut book" href="/imprint/" aria-label="Imprint: books, beautifully set"><div class="frame"></div><div class="ba">A Novel</div><div class="bt">Chapter<br>One</div><div class="rule"></div><div class="ba">Your Name</div></a>
-      <span class="sticker s2" aria-hidden="true">Imprint · books, beautifully set</span>
-      <a class="cut next" href="#vote">Something new<br>is on the way</a>
-      <span class="note" aria-hidden="true">you vote on what →</span>
-    </div>
-  </header>
-
-  <section id="tools">
-    <div class="sech"><h2>Every tool</h2><p>All free. All private. All yours.</p></div>
-    <div class="tools" id="tool-cards"></div>
-  </section>
-
-  <section>
-    <div class="two">
-      <div class="panel" id="new"><h2>What's new</h2><p class="ps">Small updates, shipped often.</p>
-        <div id="news-list"></div>
-      </div>
-      <div class="panel" id="vote"><h2>What should I build next?</h2><p class="ps">One vote per idea. The top idea gets built next.</p>
-        <div id="vote-list"></div>
-        <form class="suggest" id="suggest-form" novalidate>
-          <label class="sr" for="suggest-text">Suggest a tool</label>
-          <input id="suggest-text" name="text" maxlength="280" placeholder="Suggest a tool…" autocomplete="off">
-          <button type="submit">Send</button>
-        </form>
-        <p class="formmsg" id="suggest-msg" role="status"></p>
-      </div>
-    </div>
-  </section>
-
-  <div class="promise" id="about">
-    <div><b>Free, for real</b><span>No trials, no paywalls. Tips on Ko-fi keep the lights on.</span></div>
-    <div><b>Private by design</b><span>Your writing stays on your device. No accounts, no tracking.</span></div>
-    <div><b>Made by one person</b><span>Every email gets read and answered by a human.</span></div>
-  </div>
-  <footer><a class="logo small" href="/"><i></i>ematille</a><div class="l"><a href="https://ko-fi.com/ematille">♥ Ko-fi</a><a href="/privacy.html">Privacy</a><a href="mailto:hello@ematille.com">hello@ematille.com</a></div></footer>
+<meta property="og:title" content="Imprint — Free book formatting for ebooks and print">
+<meta property="og:description" content="Bring your manuscript. Leave with a beautifully typeset book.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://ematille.com/imprint-media/write.png">
+<link rel="icon" href="/imprint/favicon.svg">
+<link rel="stylesheet" href="/css/imprint.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Imprint","url":"https://ematille.com/","applicationCategory":"DesignApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script defer src="/js/imprint.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="/" aria-label="Imprint home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="currentColor"/><path fill="#fffaf0" d="M8 10q7-1 11 3v18q-4-4-11-3zm24 0q-7-1-11 3v18q4-4 11-3z"/><path d="M25 10v11l2-2 2 2V10" fill="#cea15c"/></svg>Imprint</a>
+<nav aria-label="Main"><a href="#studio">Studio tour</a><a href="#samples">Sample books</a><a href="#faq">FAQ</a><a href="/imprint/app/help/">Help</a></nav>
+<a class="btn" href="/imprint/app/">Open Imprint <span aria-hidden="true">↗</span></a>
+</div></header>
+<main>
+<div class="paper">
+<section class="hero wrap">
+<div class="pitch">
+<div class="label">Free book formatting</div>
+<h1>Your book,<br><em>beautifully set.</em></h1>
+<p>Write, revise and format your manuscript in your browser. Export ebooks and print PDFs for Kindle, Apple Books, KDP and more.</p>
+<div class="actions"><a class="btn" href="/imprint/app/">Open Imprint <span aria-hidden="true">→</span></a><a class="link" href="#samples">See sample books</a></div>
+<small>Free to use. No account. Your manuscript stays on your device.</small>
 </div>
+<div class="preview">
+<div class="still" role="img" aria-label="The Salt Ledger by Avery Lane, illustrated cover and a sample printed page">
+<div class="cover"><div class="frame"><div class="title"><i>The</i> Salt<br>Ledger</div><img src="/imprint-media/coast.svg" alt=""><div class="author">Avery Lane</div></div></div>
+<div class="leaf"><img id="page" width="625" height="1000" src="/imprint-media/salt-ledger-classic-5x8.png" alt=""></div>
+</div>
+<div class="switch" aria-label="Preview a printed chapter" role="group" hidden><span>Page style</span><button aria-pressed="true" data-edition="classic-5x8">Classic</button><button aria-pressed="false" data-edition="kingdom-6x9">Kingdom</button></div>
+</div>
+</section>
+</div>
+<section class="wrap space studio" id="studio">
+<div class="label">Studio tour</div>
+<h2>One manuscript, from first draft to final proof.</h2>
+<div class="tour">
+<div class="steps" role="group" aria-label="Choose a workspace to preview">
+<button aria-pressed="true" data-view="write"><b>Write</b><span>Start fresh or import a Word file. Move between chapters without losing your place or your Undo history.</span></button>
+<button aria-pressed="false" data-view="design"><b>Design</b><span>Try 24 styles. Adjust chapter headings, ornaments and drop caps while you preview the ebook.</span></button>
+<button aria-pressed="false" data-view="print"><b>Print &amp; Cover</b><span>Choose your trim and binding, check facing pages and calculate the dimensions for your cover.</span></button>
+<button aria-pressed="false" data-view="publish"><b>Publish</b><span>Check for missing details and formatting issues. Export a separate EPUB for each store or a print PDF.</span></button>
+</div>
+<a id="shot" href="/imprint-media/write.png" aria-label="Enlarge Write preview"><img id="screen" src="/imprint-media/write.png" loading="lazy" width="1440" height="922" alt="Write workspace in Imprint"></a>
+</div>
+</section>
+<section class="samples space" id="samples">
+<div class="wrap">
+<div class="label">Sample books</div>
+<h2>Read <em>The Salt Ledger</em></h2>
+<p>Try the same story on your e-reader and on paper. These files came straight from Imprint.</p>
+<div class="downloads">
+<div><h3>Print PDFs</h3>
+<a href="/imprint/samples/salt-ledger-classic-5x8.pdf">Classic <span>5 × 8 in</span></a>
+<a href="/imprint/samples/salt-ledger-kingdom-6x9.pdf">Kingdom <span>6 × 9 in</span></a></div>
+<div><h3>EPUBs for Apple Books</h3>
+<a href="/imprint/samples/salt-ledger-classic-apple.epub" download>Classic</a>
+<a href="/imprint/samples/salt-ledger-kingdom-apple.epub" download>Kingdom</a>
+<a href="/imprint/samples/salt-ledger-romance-apple.epub" download>Romance</a>
+<a href="/imprint/samples/salt-ledger-gothic-apple.epub" download>Gothic</a></div>
+<div><h3>EPUB for Kindle</h3>
+<a href="/imprint/samples/salt-ledger-kingdom-kindle.epub" download>Kingdom</a></div>
+</div>
+</div></section>
+<section class="wrap space faq" id="faq">
+<div><div class="label">FAQ</div><h2>Before you begin</h2></div>
+<div>
+<details open><summary>Is Imprint really free?</summary><p>Yes. Write and export as many books as you like. There are no subscriptions, ads or accounts. You can <a href="https://ko-fi.com/ematille">support Imprint on Ko-fi</a> if you’d like.</p></details>
+<details><summary>Where does my manuscript go?</summary><p>Imprint works locally. Your browser saves your work on this device. Clearing site data can erase your books, so download a project ZIP for a separate backup or to move between devices. <a href="/imprint/app/help/privacy.html">Read about storage and privacy</a>.</p></details>
+<details><summary>What can I import?</summary><p>Open Word (.docx), Markdown, plain text or an unencrypted reflowable EPUB. You can also start with a blank book. <a href="/imprint/app/help/importing.html">See the import guide</a>.</p></details>
+<details><summary>Does Imprint upload my book to stores?</summary><p>You choose when and where to upload the files. Review the ebook on your device and order a proof before approving a print run.</p></details>
+<details><summary>How does it compare with Vellum or Atticus?</summary><p>Imprint runs in your browser and exports ebooks and print interiors for free. <a href="/imprint/imprint-vs-vellum-vs-atticus.html">Compare tools</a> or read about <a href="/imprint/free-vellum-alternative.html">switching from Vellum</a>.</p></details>
+</div></section>
+</main>
+<footer id="tools"><div class="wrap">
+<div class="bottom"><div><h2>Imprint</h2><p>Made by ematille</p><a class="btn" href="/imprint/app/">Open Imprint <span aria-hidden="true">↗</span></a></div>
+<div><h3>Publishing guides</h3>
+<a href="/imprint/word-to-epub.html">Word to EPUB</a>
+<a href="/imprint/format-ebook-for-kindle.html">Kindle ebooks</a>
+<a href="/imprint/epub-for-apple-books-kobo-nook-google-play.html">Apple Books, Kobo and more</a>
+<a href="/imprint/kdp-paperback-formatting.html">KDP paperbacks</a>
+<a href="/imprint/ingramspark-interior-pdf.html">IngramSpark interiors</a></div>
+<div><h3>Resources</h3>
+<a href="/imprint/app/help/">Help center</a>
+<a href="/imprint/app/help/privacy.html">Privacy and backups</a>
+<a href="mailto:hello@ematille.com">Contact</a>
+<a href="https://ko-fi.com/ematille">Support on Ko-fi</a></div>
+<div><h3>Also by ematille</h3><a href="/scheme/">Scheme · Rhyme tracker ↗</a></div>
+</div></div></footer>
+</body></html>
