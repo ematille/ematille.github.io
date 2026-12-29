@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 225" fill="none" stroke="#e9c982">
+<defs>
+ <pattern id="waves" width="49" height="13" patternUnits="userSpaceOnUse"><path d="M-5 4Q5 7 18 4T51 4M5 9q8-2 20 0m6 0h5" stroke-width=".95"/></pattern>
+ <pattern id="rock" width="6" height="4" patternTransform="rotate(34)" patternUnits="userSpaceOnUse"><path d="M1 0v4" stroke-width="1.7"/></pattern>
+ <path id="star" d="M0-5Q0 0 4 0Q0 0 0 5Q0 0-4 0Q0 0 0-5" fill="#e9c982"/>
+</defs>
+<circle cx="143" cy="117" r="101" stroke-width=".8"/>
+<circle cx="143" cy="117" r="96" stroke-dasharray="1 4"/>
+<circle cx="186" cy="85" r="29" stroke-width="1"/>
+<path d="M160 73h52m-54 5h56m-57 5h58m-58 5h58m-57 5h56m-54 5h52m-49 5h46m-39 5h32" stroke-width="1.6"/>
+<use href="#star" x="53" y="63"/><use href="#star" x="139" y="35"/><use href="#star" x="233" y="48"/><use href="#star" x="76" y="98"/><use href="#star" x="261" y="87"/>
+<path d="M218 117q5-4 10 0q3-7 10-8m-90-18q-5-3-7-1q-3-5-8-5m112 14q3-3 7 0q3-5 8-5M65 78q-6-5-11-2q-2-5-8-7"/>
+<path d="M110 63L263 39 110 68M99 64L16 50l83 18" stroke-width=".8"/>
+<path d="M12 139h276v65H12" fill="#104d4d" stroke="none"/>
+<path d="M13 139H289V188Q150 222 13 193Z" fill="url(#waves)" stroke="none"/>
+<path d="M12 139h276m-130 7h42m-29 6h42m-56 7h24m-5 6h31m-37 7h25m-9 6h30" stroke-width="1.8"/>
+<path d="M12 128l21-1 13-12 9 3 10-8 29-2 26 6 17 12 6 12 18 5 9 12-28-3-12 5-10-3-12 10-28-3-17 7-22-8-29 7" fill="#104d4d" stroke-width="1.6"/>
+<path d="M13 138l28-14-8 17 24-21-4 16 14-25 22 3-32 41 54-40-20 35 29-22 20 15-26-6-19 23-26-3-32 1-24 6" fill="url(#rock)" stroke-width=".5"/>
+<g stroke-width="1.5" fill="#104d4d"><path d="M92 115l7-41h11l6 41Z"/><path d="M95 74h19l3-4H92Zm3-4V59h13v11M95 59h19l-10-8Z"/><path d="M104 51v-6m-1 64v-8m1-16v5" stroke-width="2"/><path d="M109 76h-4l4 38h6zm-8-14h7v6h-7z" fill="#e9c982"/><path d="M72 111V99l8-6h14v18Z"/><path d="M68 100l11-8h16v8Zm11 11v-8" fill="#e9c982"/></g>
+<path d="M11 179l12-7 11 5 10-3 13 8 6-4 28 6-80 5m209-10 13-13 6 2 12-11 17 4 19-18v31Z" fill="#104d4d"/>
+<path d="M224 177l20-7 8-12 15 5 20-18v11l-18 8 14 6Z" fill="url(#rock)"/>
+</svg>
